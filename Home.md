@@ -1,8 +1,8 @@
-# LINKY Project
+# LINKY Project 
 
-This project focuses on the performance states in Linux.
+This project focuses on the performance states in Linux. 
 
-> \[!NOTE]
+> [!NOTE]
 > This is still in dev, please be patient
 
-Welcome to its wiki!
+Welcome to its wiki!!
